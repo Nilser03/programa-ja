@@ -31,6 +31,7 @@ const FALLBACK_DATA = {
         { id: "oracion_ini", nombre: "Oración inicial", categoria: "oracion", detalle: "", encargado: "", estado: "pendiente" },
         { id: "dinamica", nombre: "Dinámica", categoria: "dinamica", detalle: "", encargado: "", estado: "pendiente" },
         { id: "oracion_int", nombre: "Oración intercesora", categoria: "oracion", detalle: "", encargado: "", estado: "pendiente" },
+        { id: "testimonio", nombre: "Testimonio", categoria: "testimonio", detalle: "", encargado: "", estado: "pendiente" },
         { id: "especial", nombre: "Número especial*", categoria: "especial", detalle: "", encargado: "", estado: "pendiente" },
         { id: "tema", nombre: "TEMA", categoria: "tema", detalle: "", encargado: "", estado: "pendiente", destacado: true },
         { id: "ofrendas", nombre: "Recojo de ofrendas", categoria: "ofrendas", detalle: "", encargado: "", estado: "pendiente" },
@@ -83,6 +84,7 @@ function categoryClass(cat) {
     alabanza: "cat-alabanza",
     bienvenida: "cat-bienvenida",
     oracion: "cat-oracion",
+    testimonio: "cat-testimonio",
     dinamica: "cat-dinamica",
     especial: "cat-especial",
     tema: "cat-tema",
@@ -409,7 +411,7 @@ function renderCardsView(container, months) {
         <article class="sat-card">
           <div class="sat-card-header">
             <div class="sat-card-title">Sábado ${s.dia} de ${escapeHtml(m.nombre)}</div>
-            <span class="meta-chip" style="font-size:11px;padding:3px 9px;">${s.items.filter((i) => i.encargado).length}/9 asignados</span>
+            <span class="meta-chip" style="font-size:11px;padding:3px 9px;">${s.items.filter((i) => i.encargado).length}/${s.items.length} asignados</span>
           </div>
           <div class="sat-card-list">
       `;
