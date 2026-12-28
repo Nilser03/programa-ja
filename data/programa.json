@@ -55,6 +55,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -130,6 +138,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
@@ -215,6 +231,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -295,6 +319,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -370,6 +402,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
@@ -462,6 +502,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -537,6 +585,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
@@ -622,6 +678,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -697,6 +761,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
@@ -789,6 +861,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -864,6 +944,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
@@ -949,6 +1037,14 @@
               "estado": "pendiente"
             },
             {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
               "id": "especial",
               "nombre": "Número especial*",
               "categoria": "especial",
@@ -1024,6 +1120,14 @@
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "testimonio",
+              "nombre": "Testimonio",
+              "categoria": "testimonio",
               "detalle": "",
               "encargado": "",
               "estado": "pendiente"
