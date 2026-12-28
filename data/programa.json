@@ -1,0 +1,1069 @@
+{
+  "titulo": "PROGRAMA JA",
+  "subtitulo": "Cronograma Dinámico de Actividades Sábados • Trimestre I (Enero – Marzo)",
+  "actualizado": "2026-12-27",
+  "nota": "*Número especial: confirmar participación con anticipación.",
+  "meses": [
+    {
+      "id": "enero",
+      "nombre": "Enero",
+      "abrev": "Ene",
+      "sabados": [
+        {
+          "id": "ene-2",
+          "dia": 2,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "ene-9",
+          "dia": 9,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "ene-16",
+          "dia": 16,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "ene-23",
+          "dia": 23,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "ene-30",
+          "dia": 30,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "febrero",
+      "nombre": "Febrero",
+      "abrev": "Feb",
+      "sabados": [
+        {
+          "id": "feb-6",
+          "dia": 6,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "feb-13",
+          "dia": 13,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "feb-20",
+          "dia": 20,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "feb-27",
+          "dia": 27,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marzo",
+      "nombre": "Marzo",
+      "abrev": "Mar",
+      "sabados": [
+        {
+          "id": "mar-6",
+          "dia": 6,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "mar-13",
+          "dia": 13,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "mar-20",
+          "dia": 20,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        },
+        {
+          "id": "mar-27",
+          "dia": 27,
+          "temaTitulo": "",
+          "items": [
+            {
+              "id": "canto",
+              "nombre": "Espacio de canto",
+              "categoria": "alabanza",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "bienvenida",
+              "nombre": "Bienvenida",
+              "categoria": "bienvenida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_ini",
+              "nombre": "Oración inicial",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "dinamica",
+              "nombre": "Dinámica",
+              "categoria": "dinamica",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "oracion_int",
+              "nombre": "Oración intercesora",
+              "categoria": "oracion",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "especial",
+              "nombre": "Número especial*",
+              "categoria": "especial",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "tema",
+              "nombre": "TEMA",
+              "categoria": "tema",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente",
+              "destacado": true
+            },
+            {
+              "id": "ofrendas",
+              "nombre": "Recojo de ofrendas",
+              "categoria": "ofrendas",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            },
+            {
+              "id": "despedida",
+              "nombre": "Despedida del sábado",
+              "categoria": "despedida",
+              "detalle": "",
+              "encargado": "",
+              "estado": "pendiente"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
