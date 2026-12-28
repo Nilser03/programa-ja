@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROGRAMA JA — Cronograma Dinámico de Sábados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra superior de Roles / Acceso -->
+  <div class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="role-status" id="roleStatusBadge">
+        <span class="role-dot reader"></span>
+        <span id="roleStatusText">👤 Usuario Normal • Modo Solo Lectura</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="sync-badge" id="syncBadge" title="Estado de sincronización">🌐 En línea</span>
+        <button class="btn btn-sm btn-outline-light" id="btnOpenAuth">
+          🔐 Acceso / Cambiar Rol
+        </button>
+        <button class="btn btn-sm btn-danger-soft hidden" id="btnLogoutAdmin">
+          🚪 Salir de Admin
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+    <!-- Banner principal estilo Imagen 1 -->
+    <header class="hero-banner">
+      <div class="hero-content">
+        <div class="hero-kicker">CRONOGRAMA DE ACTIVIDADES • SÁBADOS</div>
+        <h1 class="hero-title" id="docTitle">PROGRAMA JA</h1>
+        <p class="hero-subtitle" id="docSubtitle">
+          Cronograma Dinámico de Actividades Sábados • Trimestre I (Enero – Marzo)
+        </p>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-chip">📅 Enero – Marzo</div>
+        <div class="meta-chip" id="lastUpdatedChip">🕒 Actualizado: 2026-12-27</div>
+      </div>
+    </header>
+
+    <!-- Tarjetas KPI dinámicas -->
+    <section class="kpi-grid no-print">
+      <div class="kpi-card">
+        <div class="kpi-label">Meses Programados</div>
+        <div class="kpi-value" id="kpiMeses">3</div>
+        <div class="kpi-sub">Enero, Febrero y Marzo</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Total de Sábados</div>
+        <div class="kpi-value" id="kpiSabados">13</div>
+        <div class="kpi-sub">9 partes por cada sábado</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Encargados Asignados</div>
+        <div class="kpi-value"><span id="kpiAsignados">0</span> <small>/ <span id="kpiTotalItems">117</span></small></div>
+        <div class="progress-track">
+          <div class="progress-fill" id="kpiProgressBar" style="width: 0%"></div>
+        </div>
+      </div>
+      <div class="kpi-card highlight">
+        <div class="kpi-label">Temas Confirmados</div>
+        <div class="kpi-value" id="kpiConfirmados">0</div>
+        <div class="kpi-sub">Estado confirmado o completado</div>
+      </div>
+    </section>
+
+    <!-- Barra exclusiva del Administrador (oculta para Usuario Normal) -->
+    <section class="admin-toolbar hidden no-print" id="adminToolbar">
+      <div class="admin-toolbar-left">
+        <span class="admin-pill">🛡️ MODO ADMINISTRADOR ACTIVO</span>
+        <span class="admin-hint">Haz clic en cualquier <strong>Encargado</strong>, <strong>Estado</strong> o título del <strong>TEMA</strong> para editarlo en vivo.</span>
+      </div>
+      <div class="admin-toolbar-actions">
+        <button class="btn btn-sm btn-secondary" id="btnAddSaturday">➕ Agregar Sábado</button>
+        <button class="btn btn-sm btn-warning" id="btnExportJson">⬇️ Descargar JSON</button>
+        <button class="btn btn-sm btn-primary-glow" id="btnPublishGithub">☁️ Publicar en GitHub (Para todos)</button>
+        <button class="btn btn-sm btn-ghost" id="btnResetLocal" title="Descartar cambios locales y recargar desde el repositorio">🔄 Recargar Original</button>
+      </div>
+    </section>
+
+    <!-- Controles de filtro y vista -->
+    <section class="controls-bar no-print">
+      <div class="month-tabs" id="monthTabs">
+        <button class="tab-btn active" data-month="all">Todos (13)</button>
+        <button class="tab-btn" data-month="enero">Enero (5)</button>
+        <button class="tab-btn" data-month="febrero">Febrero (4)</button>
+        <button class="tab-btn" data-month="marzo">Marzo (4)</button>
+      </div>
+
+      <div class="filter-group">
+        <select id="saturdaySelect" class="input-select" aria-label="Filtrar por sábado">
+          <option value="all">Todos los sábados</option>
+        </select>
+
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" class="input-search" placeholder="Buscar encargado, tema o parte..." />
+        </div>
+
+        <div class="view-toggle" role="group" aria-label="Cambiar vista">
+          <button class="view-btn active" id="btnViewTable" title="Vista tabla (formato Word)">📋 Tabla</button>
+          <button class="view-btn" id="btnViewCards" title="Vista tarjetas">🗂️ Tarjetas</button>
+        </div>
+
+        <button class="btn btn-sm btn-outline" id="btnPrint">🖨️ Imprimir / PDF</button>
+      </div>
+    </section>
+
+    <!-- Leyenda visual de colores -->
+    <section class="legend-bar">
+      <span class="legend-title">Referencia visual:</span>
+      <span class="legend-item"><i class="dot c-alabanza"></i> Alabanza / Bienvenida</span>
+      <span class="legend-item"><i class="dot c-oracion"></i> Oración</span>
+      <span class="legend-item"><i class="dot c-dinamica"></i> Dinámica / Especial</span>
+      <span class="legend-item"><i class="dot c-tema"></i> TEMA Central</span>
+      <span class="legend-item"><i class="dot c-ofrendas"></i> Ofrendas / Cierre</span>
+    </section>
+
+    <!-- Contenedor dinámico del Programa (Tabla o Tarjetas) -->
+    <section id="programContainer" class="program-container"></section>
+
+    <footer class="doc-footer">
+      <p id="footerNote">*Número especial: confirmar participación con anticipación.</p>
+      <p class="footer-sub">Programa JA • Vista pública de solo lectura para miembros y visitantes</p>
+    </footer>
+  </main>
+
+  <!-- Modal: Login / Cambio de Rol -->
+  <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="authModalTitle">🔐 Acceso de Usuario</h2>
+        <button class="modal-close" id="btnCloseAuth" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          Elige cómo deseas ingresar al cronograma. Los visitantes normales pueden consultar todo sin editar; solo el Administrador puede modificar y publicar cambios.
+        </p>
+
+        <div class="role-selector-cards">
+          <button class="role-choice active" id="choiceNormal" type="button">
+            <div class="rc-icon">👤</div>
+            <div class="rc-title">Usuario Normal</div>
+            <div class="rc-sub">Solo ver e imprimir (sin edición)</div>
+          </button>
+          <button class="role-choice" id="choiceAdmin" type="button">
+            <div class="rc-icon">🛡️</div>
+            <div class="rc-title">Administrador</div>
+            <div class="rc-sub">Editar encargados, temas y publicar</div>
+          </button>
+        </div>
+
+        <!-- Panel Usuario Normal -->
+        <div id="normalLoginPane" class="auth-pane">
+          <div class="info-box">
+            El <strong>Usuario Normal</strong> tiene acceso libre de solo lectura para que cualquier miembro o invitado vea el cronograma sin riesgo de modificarlo.
+          </div>
+          <div class="form-row">
+            <label for="normalUserInput">Usuario (opcional)</label>
+            <input type="text" id="normalUserInput" class="form-input" value="usuario" readonly />
+          </div>
+          <button class="btn btn-primary btn-full" id="btnEnterNormal" type="button">
+            Entrar como Usuario Normal (Solo Lectura)
+          </button>
+        </div>
+
+        <!-- Panel Administrador -->
+        <form id="adminLoginPane" class="auth-pane hidden">
+          <div class="form-row">
+            <label for="adminUser">Usuario Administrador</label>
+            <input type="text" id="adminUser" class="form-input" placeholder="admin" value="admin" required />
+          </div>
+          <div class="form-row">
+            <label for="adminPass">Contraseña de Administrador</label>
+            <input type="password" id="adminPass" class="form-input" placeholder="Ingresa la contraseña" required />
+          </div>
+          <p class="auth-error hidden" id="authErrorMsg"></p>
+          <button class="btn btn-primary btn-full" type="submit">
+            🔓 Iniciar Sesión como Administrador
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Publicar en GitHub -->
+  <div class="modal-backdrop hidden" id="githubModal" role="dialog" aria-modal="true" aria-labelledby="githubModalTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h2 id="githubModalTitle">☁️ Publicar Cambios en GitHub (Para todo el mundo)</h2>
+        <button class="modal-close" id="btnCloseGithub" aria-label="Cerrar">&times;</button>
+      </div>
+      <form class="modal-body" id="githubPublishForm">
+        <div class="info-box">
+          Esta función actualiza el archivo <code>data/programa.json</code> directamente en tu repositorio de GitHub para que <strong>todos los usuarios normales del mundo</strong> vean tus cambios automáticamente. Tu Token se guarda únicamente en tu navegador local.
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="ghOwner">Usuario de GitHub</label>
+            <input type="text" id="ghOwner" class="form-input" value="Nilser03" required />
+          </div>
+          <div class="form-row">
+            <label for="ghRepo">Nombre del Repositorio</label>
+            <input type="text" id="ghRepo" class="form-input" value="programa-ja" required />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="ghBranch">Rama (Branch)</label>
+            <input type="text" id="ghBranch" class="form-input" value="main" required />
+          </div>
+          <div class="form-row">
+            <label for="ghToken">GitHub Personal Access Token (PAT)</label>
+            <input type="password" id="ghToken" class="form-input" placeholder="github_pat_... o ghp_..." required />
+          </div>
+        </div>
+
+        <p class="field-help">
+          💡 Crea un Token en GitHub: <em>Settings → Developer settings → Personal access tokens → Fine-grained tokens</em> (permiso: <strong>Contents: Read and write</strong> solo para este repo).
+        </p>
+
+        <div class="publish-status hidden" id="publishStatus"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="btnCancelGithub">Cancelar</button>
+          <button type="submit" class="btn btn-primary" id="btnConfirmPublish">🚀 Publicar Cambios Ahora</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Agregar Sábado -->
+  <div class="modal-backdrop hidden" id="addSatModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>➕ Agregar Nuevo Sábado</h2>
+        <button class="modal-close" id="btnCloseAddSat" aria-label="Cerrar">&times;</button>
+      </div>
+      <form class="modal-body" id="addSatForm">
+        <div class="form-row">
+          <label for="newSatMonth">Mes</label>
+          <select id="newSatMonth" class="form-input" required>
+            <option value="enero">Enero</option>
+            <option value="febrero">Febrero</option>
+            <option value="marzo">Marzo</option>
+            <option value="abril">Abril (Nuevo Mes)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="newSatDay">Día del Sábado (número)</label>
+          <input type="number" id="newSatDay" class="form-input" min="1" max="31" placeholder="Ej: 3" required />
+        </div>
+        <div class="form-row">
+          <label for="newSatTema">Título del TEMA (opcional)</label>
+          <input type="text" id="newSatTema" class="form-input" placeholder="Ej: Jóvenes con Propósito" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="btnCancelAddSat">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Sábado</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast de notificación -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
