@@ -398,6 +398,7 @@ body {
 }
 .c-alabanza { background: #38bdf8; }
 .c-oracion { background: #a78bfa; }
+.c-testimonio { background: #14b8a6; }
 .c-dinamica { background: #fb923c; }
 .c-tema { background: #eab308; }
 .c-ofrendas { background: var(--forest); }
@@ -616,6 +617,7 @@ body {
 .cat-alabanza   { background: #eff8ff; border-left-color: #38bdf8 !important; }
 .cat-bienvenida { background: #ecfdf5; border-left-color: #34d399 !important; }
 .cat-oracion    { background: #f5f3ff; border-left-color: #a78bfa !important; }
+.cat-testimonio { background: #f0fdfa; border-left-color: #14b8a6 !important; }
 .cat-dinamica   { background: #fff7ed; border-left-color: #fb923c !important; }
 .cat-especial   { background: #fdf2f8; border-left-color: #f472b6 !important; }
 .cat-tema       { background: var(--tema-bg); border-left-color: #d97706 !important; font-weight: 800; color: #0f172a; }
