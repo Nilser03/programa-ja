@@ -1,7 +1,7 @@
 {
   "titulo": "PROGRAMA JA",
   "subtitulo": "Cronograma Dinámico de Actividades Sábados • Trimestre I (Enero – Marzo)",
-  "actualizado": "2026-12-27",
+  "actualizado": "2027-01-02",
   "nota": "*Número especial: confirmar participación con anticipación.",
   "meses": [
     {
@@ -12,54 +12,54 @@
         {
           "id": "ene-2",
           "dia": 2,
-          "temaTitulo": "",
+          "temaTitulo": "Musical",
           "items": [
             {
               "id": "canto",
               "nombre": "Espacio de canto",
               "categoria": "alabanza",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Eduardo",
+              "estado": "confirmado"
             },
             {
               "id": "bienvenida",
               "nombre": "Bienvenida",
               "categoria": "bienvenida",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Nilser",
+              "estado": "confirmado"
             },
             {
               "id": "oracion_ini",
               "nombre": "Oración inicial",
               "categoria": "oracion",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Nilser",
+              "estado": "confirmado"
             },
             {
               "id": "dinamica",
               "nombre": "Dinámica",
               "categoria": "dinamica",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Nazaret",
+              "estado": "confirmado"
             },
             {
               "id": "oracion_int",
               "nombre": "Oración intercesora",
               "categoria": "oracion",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Raquel",
+              "estado": "confirmado"
             },
             {
               "id": "testimonio",
               "nombre": "Testimonio",
               "categoria": "testimonio",
               "detalle": "",
-              "encargado": "",
+              "encargado": "Melon",
               "estado": "pendiente"
             },
             {
@@ -67,7 +67,7 @@
               "nombre": "Número especial*",
               "categoria": "especial",
               "detalle": "",
-              "encargado": "",
+              "encargado": "------------",
               "estado": "pendiente"
             },
             {
@@ -75,8 +75,8 @@
               "nombre": "TEMA",
               "categoria": "tema",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente",
+              "encargado": "Coro Nuevo Tiempo",
+              "estado": "confirmado",
               "destacado": true
             },
             {
@@ -84,16 +84,16 @@
               "nombre": "Recojo de ofrendas",
               "categoria": "ofrendas",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Diaconos o jovenes invitados",
+              "estado": "confirmado"
             },
             {
               "id": "despedida",
               "nombre": "Despedida del sábado",
               "categoria": "despedida",
               "detalle": "",
-              "encargado": "",
-              "estado": "pendiente"
+              "encargado": "Anciano de iglesia",
+              "estado": "confirmado"
             }
           ]
         },
