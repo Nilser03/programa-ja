@@ -547,17 +547,19 @@ function setupModalsAndEvents() {
   choiceNormal.addEventListener("click", () => selectRoleTab("normal"));
   choiceAdmin.addEventListener("click", () => selectRoleTab("admin"));
 
-  document.getElementById("btnEnterNormal").addEventListener("click", () => {
+  document.getElementById("btnEnterNormal").addEventListener("click", async () => {
     state.role = "normal";
     sessionStorage.setItem(STORAGE_ROLE_KEY, "normal");
     authModal.classList.add("hidden");
+    await loadData();
     renderAll();
     showToast("👤 Modo Usuario Normal (Solo Lectura) activado.");
   });
 
-  document.getElementById("btnLogoutAdmin").addEventListener("click", () => {
+  document.getElementById("btnLogoutAdmin").addEventListener("click", async () => {
     state.role = "normal";
     sessionStorage.setItem(STORAGE_ROLE_KEY, "normal");
+    await loadData();
     renderAll();
     showToast("Has vuelto al modo Usuario Normal (Solo Lectura).");
   });
@@ -574,8 +576,14 @@ function setupModalsAndEvents() {
       sessionStorage.setItem(STORAGE_ROLE_KEY, "admin");
       authModal.classList.add("hidden");
       document.getElementById("adminPass").value = "";
+      await loadData();
       renderAll();
-      showToast("🛡️ Sesión de Administrador iniciada. ¡Ya puedes editar!");
+      const hasDraft = !!localStorage.getItem(STORAGE_DATA_KEY);
+      showToast(
+        hasDraft
+          ? "🛡️ Sesión Admin iniciada — borrador local recuperado (recuerda Publicar en GitHub)."
+          : "🛡️ Sesión de Administrador iniciada. ¡Ya puedes editar!"
+      );
     } else {
       errEl.textContent = "Usuario o contraseña de administrador incorrectos.";
       errEl.classList.remove("hidden");
